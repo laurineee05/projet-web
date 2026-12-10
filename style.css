@@ -327,3 +327,9 @@ footer {
 .dark-mode .btn-principal:hover {
     background-color: #ddb6c4;
 }
+
+.dark-mode .hero,
+.dark-mode .section-information,
+.dark-mode footer {
+    background-color: #5a5f66;
+}
