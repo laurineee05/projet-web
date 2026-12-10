@@ -8,12 +8,59 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <h1>Trouvez un club de football féminin !</h1>
-    <nav>
-      <a href="index.html">Accueil</a>
-    </nav>
-  </header>
+  <header class="header">
+
+    <!-- Conteneur principal du menu -->
+    <div class="header-container">
+
+        <!-- Logo du site -->
+        <div class="logo">
+            LOGO
+        </div>
+
+        <!-- Navigation principale -->
+        <nav class="navigation">
+
+            <ul class="menu">
+                <li>
+                    <a href="index.html">Accueil</a>
+                </li>
+
+                <li>
+                    <a href="criteres.html">Critères</a>
+                </li>
+
+                <li>
+                    <a href="equipes.html">Équipes</a>
+                </li>
+
+                <li>
+                    <a href="credits.html">Crédits</a>
+                </li>
+            </ul>
+
+        </nav>
+
+        <!-- Zone des paramètres -->
+        <div class="options">
+
+            <!-- Sélecteur de langue -->
+            <label for="langue">Langue</label>
+            <select id="langue" name="langue">
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+            </select>
+
+            <!-- Bouton mode sombre -->
+            <button id="theme-button" type="button">
+                Sombre
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
 
   <main>
         <!-- Section d'introduction -->
