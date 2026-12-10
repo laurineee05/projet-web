@@ -178,7 +178,11 @@ footer {
 }
 
 .hero-content p {
-    margin-bottom: 25px;
+    margin-top: 40px;
+    margin-bottom: 35px;
+
+    font-size: 1.1rem;
+    line-height: 1.8;
 }
 
 .btn-principal {
@@ -218,6 +222,59 @@ footer {
     font-size: 0.9rem;
 }
 
+.section-information {
+    background-color: white;
+
+    margin: 20px;
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section-information h2 {
+    margin-bottom: 25px;
+}
+
+.section-information p {
+    line-height: 1.8;
+}
+
+
+
+
+
+
+
+
+.section-video {
+    background-color: white;
+
+    margin: 20px;
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+    text-align: center;
+}
+
+.video-container video {
+    width: 100%;
+    max-width: 800px;
+
+    border-radius: 12px;
+}
+
+.legende-video {
+    margin-top: 15px;
+
+    color: #666666;
+
+    font-style: italic;
+}
 /* =========================
    MODE SOMBRE
 ========================= */
