@@ -216,3 +216,56 @@ footer {
     text-align: center;
     font-size: 0.9rem;
 }
+
+/* =========================
+   MODE SOMBRE
+========================= */
+
+.dark-mode {
+    background-color: #554c53;
+    color: #f5f5f5;
+}
+
+.dark-mode .header {
+    background-color: #665a66;
+}
+
+.dark-mode .hero {
+    background-color: #5a5f66;
+}
+
+.dark-mode footer {
+    background-color: #5a5f66;
+}
+
+.dark-mode .logo {
+    background-color: #6b7178;
+}
+
+.dark-mode .logo a {
+    color: white;
+}
+
+.dark-mode .menu a {
+    background-color: #6b7178;
+    color: white;
+}
+
+.dark-mode .menu a:hover {
+    background-color: #c99aad;
+}
+
+.dark-mode .options select,
+.dark-mode .options button {
+    background-color: #6b7178;
+    color: white;
+    border-color: #9ca3af;
+}
+
+.dark-mode .btn-principal {
+    background-color: #d4a7b7;
+}
+
+.dark-mode .btn-principal:hover {
+    background-color: #ddb6c4;
+}
