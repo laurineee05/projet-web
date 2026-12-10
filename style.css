@@ -54,13 +54,23 @@ body {
    LOGO
 ========================= */
 .logo {
-    font-size: 1.3rem;
+    background-color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 12px;
+
     font-weight: bold;
 
-    padding: 12px 24px;
+    letter-spacing: 1px;
+}
 
-    border: 2px solid var(--rose-principal);
-    border-radius: 8px;
+.logo a {
+    text-decoration: none;
+
+    color: #d87093;
+
+    font-size: 1.1rem;
 }
 
 /* =========================
