@@ -275,6 +275,32 @@ footer {
 
     font-style: italic;
 }
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(208, 156, 198);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #a97e9b;
+    color: rgb(196, 146, 183);
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #b991ae;
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #f9f2f5;
+}
 /* =========================
    MODE SOMBRE
 ========================= */
@@ -333,3 +359,5 @@ footer {
 .dark-mode footer {
     background-color: #5a5f66;
 }
+
+
