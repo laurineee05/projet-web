@@ -97,9 +97,10 @@ body {
     transition: 0.3s;
 }
 
-.menu a:hover {
-    background-color: var(--rose-principal);
-    color: var(--blanc);
+.menu a.page-active {
+    background-color: #d4a7b7;
+    color: white;
+    font-weight: bold;
 }
 
 /* =========================
