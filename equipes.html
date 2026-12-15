@@ -64,6 +64,201 @@
 </header>
 
   <main> 
+    <!-- =========================
+         SECTION DES FILTRES
+    ========================= -->
+
+    <section class="section-filtres">
+
+        <h1>Rechercher une équipe</h1>
+
+        <p>
+            Sélectionnez vos critères pour trouver
+            une équipe de football féminin dans le canton de Vaud.
+        </p>
+
+        <!-- Formulaire contenant les filtres -->
+        <form id="formulaire-filtres">
+
+            <div class="filtres-container">
+
+                <!-- Filtre : nombre d'entraînements -->
+                <div class="filtre">
+
+                    <label for="entrainements">
+                        Nombre d'entraînements
+                    </label>
+
+                    <select id="entrainements" name="entrainements">
+                        <option value="">Tous</option>
+                        <option value="1">1 par semaine</option>
+                        <option value="2">2 par semaine</option>
+                        <option value="3">3 par semaine</option>
+                        <option value="4">4 par semaine</option>
+                    </select>
+
+                </div>
+
+                <!-- Filtre : région -->
+                <div class="filtre">
+
+                    <label for="region">
+                        Région
+                    </label>
+
+                    <select id="region" name="region">
+                        <option value="">Toutes les régions</option>
+                        <option value="lausanne">Lausanne</option>
+                        <option value="la-cote">La Côte</option>
+                        <option value="nord-vaudois">Nord vaudois</option>
+                        <option value="riviera">Riviera</option>
+                        <option value="broye">Broye</option>
+                    </select>
+
+                </div>
+
+                <!-- Filtre : catégorie -->
+                <div class="filtre">
+
+                    <label for="categorie">
+                        Catégorie
+                    </label>
+
+                    <select id="categorie" name="categorie">
+                        <option value="">Toutes les catégories</option>
+                        <option value="ff14">FF14</option>
+                        <option value="ff17">FF17</option>
+                        <option value="actives">Actives</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Bouton pour lancer la recherche -->
+            <button type="submit" class="btn-principal">
+                Rechercher
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- =========================
+         SECTION DES RÉSULTATS
+    ========================= -->
+
+    <section class="section-resultats">
+
+        <h2>Résultats trouvés</h2>
+
+        <p id="nombre-resultats" aria-live="polite">
+            Sélectionnez vos critères pour trouver une équipe.
+        </p>
+
+        <!-- Grille contenant les équipes -->
+        <div class="grille-equipes">
+
+            <!-- Équipe 1 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="ff19"
+                     data-entrainements="2">
+
+                <!-- Partie supérieure : logo -->
+                <div class="carte-logo">
+                    <img src="logo.png" alt="Logo provisoire du club 1">
+                </div>
+
+                <!-- Partie inférieure : informations -->
+                <div class="carte-informations">
+                    <h3>Club exemple 1</h3>
+                    <p>Catégorie : FF-19</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 2 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="logo.png" alt="Logo provisoire du club 2">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Club exemple 2</h3>
+                    <p>Catégorie : Actives</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 3 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="ff15"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="logo.png" alt="Logo provisoire du club 3">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Club exemple 3</h3>
+                    <p>Catégorie : FF-15</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 4 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="logo.png" alt="Logo provisoire du club 4">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Club exemple 4</h3>
+                    <p>Catégorie : Actives</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 5 -->
+            <article class="carte-equipe"
+                     data-region="broye"
+                     data-categorie="ff19"
+                     data-entrainements="1">
+
+                <div class="carte-logo">
+                    <img src="logo.png" alt="Logo provisoire du club 5">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Club exemple 5</h3>
+                    <p>Catégorie : FF-19</p>
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- Message si aucune équipe ne correspond -->
+        <p id="aucun-resultat" hidden>
+            Aucune équipe ne correspond à votre recherche.
+        </p>
+
+    </section>
     </main>
 
   <footer>
