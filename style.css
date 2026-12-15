@@ -276,28 +276,46 @@ footer {
 
 
 
+/* =========================
+   TABLEAU DES CLUBS
+========================= */
+
+/* Style général du tableau */
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: rgb(208, 156, 198);
-    border-radius: 15px;
+    background-color: white;
+    border: 2px solid #c5b5bf;
+    border-radius: 10px;
     overflow: hidden;
 }
 
+/* En-têtes du tableau */
 th {
-    background-color: #a97e9b;
-    color: rgb(196, 146, 183);
+    background-color: #f3e5ed;
+    color: #444444;
     padding: 15px;
-}
-
-td {
-    padding: 15px;
-    border-bottom: 1px solid #b991ae;
     text-align: center;
+    border: 1px solid #c5b5bf;
 }
 
-tr:hover {
-    background-color: #f9f2f5;
+/* Cellules du tableau */
+td {
+    background-color: white;
+    color: #4a4a4a;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #c5b5bf;
+}
+
+/* Une ligne sur deux */
+tr:nth-child(even) td {
+    background-color: #faf7f9;
+}
+
+/* Effet au passage de la souris */
+tr:hover td {
+    background-color: #f5eaf0;
 }
 /* =========================
    MODE SOMBRE
