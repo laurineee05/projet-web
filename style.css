@@ -377,3 +377,347 @@ tr:hover td {
 }
 
 
+
+/* ==========================================
+   PAGE ÉQUIPES
+========================================== */
+
+
+/* ==========================================
+   SECTION DES FILTRES
+========================================== */
+
+.section-filtres {
+    background-color: white;
+    margin: 20px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Titre principal */
+.section-filtres h1 {
+    font-size: 2rem;
+    color: #4a4a4a;
+    margin-bottom: 15px;
+}
+
+/* Texte de présentation */
+.section-filtres p {
+    color: #666666;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   DISPOSITION DES FILTRES
+========================================== */
+
+/* Les trois filtres sont alignés */
+.filtres-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+/* Chaque filtre */
+.filtre {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Nom du filtre */
+.filtre label {
+    font-weight: bold;
+    color: #4a4a4a;
+    font-size: 0.95rem;
+}
+
+/* Menu déroulant */
+.filtre select {
+    width: 100%;
+    padding: 14px;
+
+    background-color: #faf8f9;
+    color: #4a4a4a;
+
+    border: 1px solid #d8cbd2;
+    border-radius: 10px;
+
+    font-size: 0.95rem;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* Effet lorsqu'on sélectionne un filtre */
+.filtre select:focus {
+    outline: 2px solid #d4a7b7;
+    border-color: #d4a7b7;
+}
+
+/* Bouton rechercher */
+.section-filtres .btn-principal {
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+
+    background-color: #e8cbd8;
+    color: #40383e;
+
+    padding: 14px 30px;
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+/* Effet au survol */
+.section-filtres .btn-principal:hover {
+    background-color: #d4a7b7;
+}
+
+
+/* ==========================================
+   SECTION DES RÉSULTATS
+========================================== */
+
+.section-resultats {
+    background-color: white;
+
+    margin: 20px;
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Titre des résultats */
+.section-resultats h2 {
+    font-size: 1.7rem;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+}
+
+/* Texte sous le titre */
+.section-resultats > p {
+    color: #777777;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   GRILLE DES ÉQUIPES
+========================================== */
+
+/* Trois cartes par ligne */
+.grille-equipes {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* ==========================================
+   CARTES DES ÉQUIPES
+========================================== */
+
+/* Carte complète */
+.carte-equipe {
+    background-color: white;
+
+    border: 1px solid #e5dce1;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 300px;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Animation au passage de la souris */
+.carte-equipe:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ==========================================
+   PARTIE SUPÉRIEURE : LOGO
+========================================== */
+
+.carte-logo {
+    background-color: #faf7f9;
+
+    height: 180px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    border-bottom: 1px solid #e5dce1;
+}
+
+/* Image du logo */
+.carte-logo img {
+    max-width: 140px;
+    max-height: 130px;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    transition: transform 0.2s;
+}
+
+/* Le logo s'agrandit légèrement au survol */
+.carte-equipe:hover .carte-logo img {
+    transform: scale(1.05);
+}
+
+
+/* ==========================================
+   PARTIE INFÉRIEURE : INFORMATIONS
+========================================== */
+
+.carte-informations {
+    padding: 25px;
+
+    background-color: white;
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Nom du club */
+.carte-informations h3 {
+    font-size: 1.2rem;
+    color: #484048;
+
+    margin-bottom: 10px;
+}
+
+/* Catégorie */
+.carte-informations p {
+    font-size: 0.95rem;
+    color: #777777;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX ÉCRANS
+========================================== */
+
+/* Tablettes : deux cartes par ligne */
+@media (max-width: 900px) {
+
+    .grille-equipes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .filtres-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Téléphones : une carte par ligne */
+@media (max-width: 600px) {
+
+    .grille-equipes {
+        grid-template-columns: 1fr;
+    }
+
+    .section-filtres,
+    .section-resultats {
+        margin: 10px 0;
+        padding: 20px;
+    }
+
+    .carte-logo {
+        height: 160px;
+    }
+
+}
+
+
+/* ==========================================
+   MODE SOMBRE : PAGE ÉQUIPES
+========================================== */
+
+/* Fond des sections */
+.dark-mode .section-filtres,
+.dark-mode .section-resultats {
+    background-color: #5a5f66;
+}
+
+/* Titres et textes */
+.dark-mode .section-filtres h1,
+.dark-mode .section-filtres p,
+.dark-mode .section-resultats h2,
+.dark-mode .section-resultats > p,
+.dark-mode .filtre label {
+    color: #f5f5f5;
+}
+
+/* Menus déroulants */
+.dark-mode .filtre select {
+    background-color: #6b7178;
+    color: white;
+    border-color: #85818a;
+}
+
+/* Cartes des équipes */
+.dark-mode .carte-equipe {
+    background-color: #62676e;
+    border-color: #85818a;
+}
+
+/* Partie du logo */
+.dark-mode .carte-logo {
+    background-color: #6b7178;
+    border-color: #85818a;
+}
+
+/* Partie des informations */
+.dark-mode .carte-informations {
+    background-color: #62676e;
+}
+
+/* Nom du club */
+.dark-mode .carte-informations h3 {
+    color: white;
+}
+
+/* Catégorie */
+.dark-mode .carte-informations p {
+    color: #eeeeee;
+}
+
+/* Bouton rechercher */
+.dark-mode .section-filtres .btn-principal {
+    background-color: #d4a7b7;
+    color: #292329;
+}
+
+/* Survol du bouton */
+.dark-mode .section-filtres .btn-principal:hover {
+    background-color: #e5c4d4;
+}
