@@ -54,23 +54,21 @@ body {
    LOGO
 ========================= */
 .logo {
-    background-color: white;
-
-    padding: 12px 20px;
-
-    border-radius: 12px;
-
-    font-weight: bold;
-
-    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
 }
 
-.logo a {
-    text-decoration: none;
+/* Taille du logo */
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
 
-    color: #d87093;
-
-    font-size: 1.1rem;
+/* Effet au survol */
+.logo img:hover {
+    opacity: 0.8;
+    transition: 0.3s;
 }
 
 /* =========================
