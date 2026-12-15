@@ -721,3 +721,162 @@ tr:hover td {
 .dark-mode .section-filtres .btn-principal:hover {
     background-color: #e5c4d4;
 }
+
+/* =========================
+   PAGE CRÉDITS ET SOURCES
+========================= */
+
+/* Conteneur principal */
+.section-credits {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 20px;
+}
+
+/* Case blanche du titre */
+.section-credits > h1 {
+    background-color: white;
+    color: #4a4a4a;
+
+    padding: 35px 40px 10px;
+
+    border-radius: 15px 15px 0 0;
+
+    font-size: 2rem;
+}
+
+/* Introduction */
+.introduction-credits {
+    background-color: white;
+    color: #666666;
+
+    padding: 0 40px 35px;
+
+    border-radius: 0 0 15px 15px;
+
+    /* Rapproche le texte du titre */
+    margin-top: -25px;
+    line-height: 1.8;
+}
+
+/* Cases blanches des crédits */
+.bloc-credits {
+    background-color: white;
+
+    padding: 40px;
+    border-radius: 15px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Titres des cases */
+.bloc-credits h2 {
+    color: #4a4a4a;
+
+    font-size: 1.5rem;
+
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+
+    /* Ligne de séparation rose pâle */
+    border-bottom: 2px solid #f0dce6;
+}
+
+/* Paragraphes */
+.bloc-credits p {
+    color: #666666;
+
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Informations importantes */
+.bloc-credits strong {
+    color: #484048;
+}
+
+/* Liens vers les sources */
+.lien-source {
+    display: inline-block;
+
+    background-color: #f0dce6;
+    color: #484048;
+
+    padding: 12px 20px;
+    margin-top: 10px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+/* Effet au survol */
+.lien-source:hover {
+    background-color: #e5c4d4;
+}
+
+/* =========================
+   MODE SOMBRE : CRÉDITS
+========================= */
+
+/* Fond des cases */
+.dark-mode .section-credits > h1,
+.dark-mode .introduction-credits,
+.dark-mode .bloc-credits {
+    background-color: #5a5f66;
+}
+
+/* Textes */
+.dark-mode .section-credits > h1,
+.dark-mode .introduction-credits,
+.dark-mode .bloc-credits h2,
+.dark-mode .bloc-credits p,
+.dark-mode .bloc-credits strong {
+    color: #f5f5f5;
+}
+
+/* Séparation des titres */
+.dark-mode .bloc-credits h2 {
+    border-bottom-color: #85818a;
+}
+
+/* Liens */
+.dark-mode .lien-source {
+    background-color: #d4a7b7;
+    color: #292329;
+}
+
+.dark-mode .lien-source:hover {
+    background-color: #e5c4d4;
+}
+
+/* =========================
+   VERSION TÉLÉPHONE
+========================= */
+
+@media (max-width: 600px) {
+
+    .section-credits {
+        margin: 10px 0;
+        gap: 20px;
+    }
+
+    .section-credits > h1 {
+        padding: 25px 20px 10px;
+        font-size: 1.6rem;
+    }
+
+    .introduction-credits {
+        padding: 0 20px 25px;
+        margin-top: -20px;
+    }
+
+    .bloc-credits {
+        padding: 25px 20px;
+    }
+
+}
