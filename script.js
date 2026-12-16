@@ -252,3 +252,49 @@ if (formulaireFiltres) {
         });
 
     }
+
+
+    /* =========================
+        CHANGEMENT DE LANGUE
+        ========================= */
+
+// Récupérer le sélecteur de langue
+const selectLangue = document.querySelector("#langue");
+
+// Vérifier que le sélecteur existe
+if (selectLangue) {
+
+    // Identifier la langue actuelle
+    const langueActuelle = document.documentElement.lang;
+
+    // Afficher la bonne langue dans le menu
+    selectLangue.value = langueActuelle === "en" ? "en" : "fr";
+
+    // Détecter le changement de langue
+    selectLangue.addEventListener("change", function () {
+
+        // Récupérer la langue choisie
+        const nouvelleLangue = selectLangue.value;
+
+        // Récupérer le nom de la page actuelle
+        const pageActuelle = window.location.pathname.split("/").pop();
+
+        // Retirer le suffixe anglais et l'extension HTML
+        const nomPage = (pageActuelle || "index.html")
+            .replace(/-en\.html$/, ".html")
+            .replace(/\.html$/, "");
+
+        // Construire le nom du fichier dans la langue choisie
+        if (nouvelleLangue === "en") {
+
+            window.location.href = nomPage + "-en.html";
+
+        } else {
+
+            window.location.href = nomPage + ".html";
+
+        }
+
+    });
+
+}
