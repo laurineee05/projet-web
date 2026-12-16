@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football féminin Vaud</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+
+    <!-- Conteneur principal du menu -->
+    <div class="header-container">
+
+        <!-- Logo du site -->
+       <div class="logo">
+            <a href="index.html">
+                 <img src="logo.png" alt="Logo Féminin Vaud">
+             </a>
+        </div>
+
+
+        <!-- Navigation principale -->
+        <nav class="navigation">
+
+            <ul class="menu">
+                <li>
+                    <a href="index.html">Accueil</a>
+                </li>
+
+                <li>
+                    <a href="criteres.html">Critères</a>
+                </li>
+
+                <li>
+                    <a href="equipes.html" class="page-active">Équipes</a>
+                </li>
+
+                <li>
+                    <a href="credits.html">Crédits</a>
+                </li>
+            </ul>
+
+        </nav>
+        <div class="options">
+
+            <!-- Sélecteur de langue -->
+            <label for="langue">Langue</label>
+            <select id="langue" name="langue">
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+            </select>
+
+            <!-- Bouton mode sombre -->
+            <button id="theme-button" type="button">
+                Sombre
+            </button>
+
+            <!-- Réglage de la taille du texte -->
+            <div class="taille-texte">
+
+            <!-- Texte du curseur -->
+            <label for="taille-police">
+                 Taille du texte
+            </label>
+
+            <!-- Curseur pour modifier la taille -->
+            <input
+                type="range"
+                id="taille-police"
+                min="80"
+                max="150"
+                step="1"
+                value="100"
+    >
+
+        <!-- Affichage du pourcentage -->
+        <span id="valeur-taille">100 %</span>
+
+        
+        </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+  <main> 
+    <!-- =========================
+         SECTION DES FILTRES
+    ========================= -->
+
+    <section class="section-filtres">
+
+        <h1>Rechercher une équipe</h1>
+
+        <p>
+            Sélectionnez vos critères pour trouver
+            une équipe de football féminin dans le canton de Vaud.
+        </p>
+
+        <!-- Formulaire contenant les filtres -->
+        <form id="formulaire-filtres">
+
+            <div class="filtres-container">
+
+                <!-- Filtre : nombre d'entraînements -->
+                <div class="filtre">
+
+                    <label for="entrainements">
+                        Nombre d'entraînements
+                    </label>
+
+                    <select id="entrainements" name="entrainements">
+                        <option value="">Tous</option>
+                        <option value="1">1 par semaine</option>
+                        <option value="2">2 par semaine</option>
+                        <option value="3">3 par semaine</option>
+                        <option value="4">4 par semaine</option>
+                    </select>
+
+                </div>
+
+                <!-- Filtre : région -->
+                <div class="filtre">
+
+                    <label for="region">
+                        Région
+                    </label>
+
+                    <select id="region" name="region">
+                        <option value="">Toutes les régions</option>
+                        <option value="lausanne">Lausanne</option>
+                        <option value="la-cote">La Côte</option>
+                        <option value="nord-vaudois">Nord vaudois</option>
+                        <option value="riviera">Riviera</option>
+                        <option value="autre-canton">Autre canton</option>
+                        <option value="broye">Broye</option>
+                    </select>
+
+                </div>
+
+                <!-- Filtre : catégorie -->
+                <div class="filtre">
+
+                    <label for="categorie">
+                        Catégorie
+                    </label>
+
+                    <select id="categorie" name="categorie">
+                        <option value="">Toutes les catégories</option>
+                        <option value="ff14">FF14</option>
+                        <option value="ff17">FF17</option>
+                        <option value="actives">Actives</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Bouton pour lancer la recherche -->
+            <button type="submit" class="btn-principal">
+                Rechercher
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- =========================
+         SECTION DES RÉSULTATS
+    ========================= -->
+
+    <section class="section-resultats">
+
+        <h2>Résultats trouvés</h2>
+
+        <p id="nombre-resultats" aria-live="polite">
+            Sélectionnez vos critères pour trouver une équipe.
+        </p>
+
+        <!-- Grille contenant les équipes -->
+        <div class="grille-equipes">
+
+            <!-- Équipe 1 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="Actives"
+                     data-entrainements="4">
+
+                <!-- Partie supérieure : logo -->
+                <div class="carte-logo">
+                    <img src="csinterstar.png" alt="Logo CS Interstar">
+                </div>
+
+                <!-- Partie inférieure : informations -->
+                <div class="carte-informations">
+                    <h3>CS Interstar</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 2 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="xamax.png" alt="Logo Xamax Audax">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Xamax Audax</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 3 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="airelelignon.png" alt="Logo de Aïre-Le-Lignon">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Aïre-Le-Lignon</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 4 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="villarsurglane.jpg" alt="Logo de villar-sur-glane">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Villars-sur-Glâne</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 5 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="lancy.png" alt="Logo Lancy">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Lancy FC</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article> 
+
+            <!-- Équipe 6 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="etoy.png" alt="Logo Etoy">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Etoy</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 7 -->
+            <article class="carte-equipe"
+                     data-region="Broye"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="mezière.png" alt="Logo Mezières">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Vuisternens/Mézières</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 8 -->
+            <article class="carte-equipe"
+                     data-region="Broye"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="thierrens.png" alt="Logo FC Thierrens">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Thierrens</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+
+            <!-- Équipe 9 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="chablais.png" alt="Logo Team Chablais féminin">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Team Chablais féminin</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 10 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="murten.png" alt="Logo FC Murten">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Murten</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 11 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="vetroz.png" alt="Logo FC Vétroz">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Vétroz</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 12 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="4">
+
+                <div class="carte-logo">
+                    <img src="champel.png" alt="Logo FC Champel">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Champel Féminine</h3>
+                    <p>Catégorie : 2e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 13 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="prilly.png" alt="Logo FC Prilly">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Prilly Sports</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 14 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="US.png" alt="Logo US Terre Sainte">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>US Terre Sainte II</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 15 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="luc.png" alt="Logo LUC-Dorigny">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>AF LUC-Dorigny</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 16 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="plo.png" alt="Logo Team PLO 1 PC">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Team Plan-Les-Ouates 1 PC</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 17 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="csinterstar.png" alt="Logo csinterstar 2">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>CS Interstar 2</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 18 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="onex.png" alt="Logo FC Onex">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Onex Féminine I</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 19 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="veyrier.png" alt="Logo FC Veyrier Sports">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Veyrier Sports 1</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 20 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="azzurri.png" alt="Logo FC Azzuri 90 Plan-Les-Ouates">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Azzurri 90 LS</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 21 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="prangins.png" alt="Logo FC Prangins">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Prangins Féminin Sport la Côte</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 22 -->
+            <article class="carte-equipe"
+                     data-region="autre-canton"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="airelelignon.png" alt="Logo FC Aire-le-Lignon">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Aire-le-Lignon 2</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 23 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="gingins.png" alt="Logo FC Gingins">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Gingins</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+             <!-- Équipe 24 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="aubonne.png" alt="Logo FC Chêne Aubonne">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Chêne Aubonne</h3>
+                    <p>Catégorie : 3e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 25 -->
+            <article class="carte-equipe"
+                     data-region="broye"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="echallens.png" alt="Logo FC Echallens Région">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Echallens Région</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 26 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="renens.png" alt="Logo FC Renens">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Renens II</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 27 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="champagne.png" alt="Logo FC Champagne-Sports">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Champagne Sports</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 28 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="chavornay.png" alt="Logo FC Chavornay Sports">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Chavornay Sports</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+             <!-- Équipe 29 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="valleejoux.png" alt="Logo FC Vallé de Joux">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Vallée de Joux</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 30 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="vallon.png" alt="Logo FC Vallon du Nozon">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Vallon du Nozon</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 31 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="azzurri.png" alt="Logo FC Azzurri">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Azzurri 90 LS I</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 32 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="US.png" alt="Logo US Terre Sainte">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>US Terre Sainte</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 33 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="lausannenord.png" alt="Logo Lausanne Nord II">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Lausanne Nord II</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 34 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="saintlegier.png" alt="Logo FC Saint-Légier">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Saint-Légier</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 35 -->
+            <article class="carte-equipe"
+                     data-region="broye"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="echallens.png" alt="Logo FC Echallens Région">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Echallens Région II</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 36 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="concordia.png" alt="Logo FC Concordia">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Concordia LS</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 37 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="actives"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="renens.png" alt="Logo FC Renens">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Renens III</h3>
+                    <p>Catégorie : 4e Ligue</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 38 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="US.png" alt="Logo US Terre Sainte">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>US Terre Sainte II</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 39 -->
+            <article class="carte-equipe"
+                     data-region="broye"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="echallens.png" alt="Logo FC Echallens">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Echallens Région</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 40 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="prangins.png" alt="Logo Prangins Sports">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Prangins Sport 1</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 41 -->
+            <article class="carte-equipe"
+                     data-region="broye"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="venoge.png" alt="Logo FC enoge">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Venoge I</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 42 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="montreux.png" alt="Logo FC Montreux-Sports">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Montreux-Sports I</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 43 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="concordia.png" alt="Logo UFC Concordia LS">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Concordia LS I</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 44 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="renens.png" alt="Logo FC Renens">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Renens</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 45 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="US.png" alt="Logo US Terre Sainte">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>US Terre Sainte III</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 46 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="yvorne.png" alt="Logo FC Yvorne">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Yvorne</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 47 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="FF17"
+                     data-entrainements="3">
+
+                <div class="carte-logo">
+                    <img src="roche.png" alt="Logo FC Roche">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Roche</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 48 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="ecublens.png" alt="Logo FC Ecublens">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Ecublens</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 49 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="bex.png" alt="Logo FC Bex">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Bex</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 50 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="concordia.png" alt="Logo FC Concordia">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Concordia LS II</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 51 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="vevey.png" alt="Logo FC Vevey-Sprts">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Vevey-Sprts I</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 52 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="lausannenord.png" alt="Logo FC Lausanne Nord Academy">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Lausanne Nord Academy</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 53 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="bussigny.png" alt="Logo FC Bussigny">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Bussigny</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 54 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="montreux.png" alt="Logo FC Montreux-Sports">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Montreux-Sports</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 55 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="slo.png" alt="Logo FC Stade-Lausanne-Ouchy I">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Stade-Lausanne-Ouchy I</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 56 -->
+            <article class="carte-equipe"
+                     data-region="broye"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="etoile.png" alt="Logo FC Etoile-Broye">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Etoile-Broye</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 57 -->
+            <article class="carte-equipe"
+                     data-region="broye"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="venoge.png" alt="Logo FC Venoge">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Venoge II</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 58 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="italia.png" alt="Logo FC Italia Nyon">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Italia Nyon</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 59 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="gimel.png" alt="Logo FC Gimel-Bière">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Gimel-Bière</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 60 -->
+            <article class="carte-equipe"
+                     data-region="riviera"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="lutry.png" alt="Logo FC Lutry">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Lutry</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 61 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="valmont.png" alt="Logo FC Valmont">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Valmont</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 62 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="grange.png" alt="Logo FC Granges-Marnand">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Granges Marnand</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 63 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="slo.png" alt="Logo FC Stade-Lausanne-Ouchy">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Stade-Lausanne-Ouchy II</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 64 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="prangins.png" alt="Logo FC Prangins Sports">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Prangins Sport II</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 65 -->
+            <article class="carte-equipe"
+                     data-region="lausanne"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="cheseaux.png" alt="Logo FC Cheseaux-Romanel">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Cheseaux-Romanel</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 66 -->
+            <article class="carte-equipe"
+                     data-region="la-cote"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="gland.png" alt="Logo FC Futsal Club Gland">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>Futsal Club Gland</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+            <!-- Équipe 67 -->
+            <article class="carte-equipe"
+                     data-region="nord-vaudois"
+                     data-categorie="FF17"
+                     data-entrainements="2">
+
+                <div class="carte-logo">
+                    <img src="payerne.png" alt="Logo FC Stade-Payerne">
+                </div>
+
+                <div class="carte-informations">
+                    <h3>FC Stade-Payerne</h3>
+                    <p>Catégorie : FF17</p>
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+
+
+
+        <!-- Message si aucune équipe ne correspond -->
+        <p id="aucun-resultat" hidden>
+            Aucune équipe ne correspond à votre recherche.
+        </p>
+
+    </section>
+    </main>
+
+  <footer>
+    <p>Laurine Cardinaux · 3MOCINF1 · Gymnase du Bugnon</p>
+  </footer>
+</body>
+</html>
