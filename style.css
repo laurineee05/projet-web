@@ -1167,3 +1167,117 @@ tr:hover td {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* =========================
+   Dark Pattern
+========================= */
+
+/* Fond derrière la fenêtre */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.35);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    z-index: 1000;
+}
+
+/* Masquer la fenêtre */
+.popup-overlay[hidden] {
+    display: none;
+}
+
+/* Case blanche */
+.popup-contenu {
+    position: relative;
+
+    background-color: white;
+    color: #4a4a4a;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    max-width: 450px;
+    width: 100%;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Titre */
+.popup-contenu h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Texte */
+.popup-contenu p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Croix de fermeture */
+.popup-fermer {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    background: none;
+    border: none;
+
+    font-size: 1.8rem;
+    color: #666666;
+
+    cursor: pointer;
+}
+
+/* Organisation des boutons */
+.popup-boutons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Style commun aux boutons */
+.popup-boutons button {
+    padding: 12px 18px;
+
+    border-radius: 10px;
+    border: 1px solid #d8cbd2;
+
+    font-size: 0.95rem;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+/* Bouton principal */
+.popup-btn-principal {
+    background-color: #e8cbd8;
+    color: #40383e;
+}
+
+/* Deuxième choix */
+.popup-btn-secondaire {
+    background-color: #f8f3f6;
+    color: #40383e;
+}
+
+/* Refus */
+.popup-btn-refuser {
+    background-color: white;
+    color: #4a4a4a;
+}
+
+/* Effet au survol */
+.popup-boutons button:hover {
+    background-color: #e5c4d4;
+}

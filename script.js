@@ -196,3 +196,59 @@ if (formulaireFiltres) {
         modifierTailleTexte();
 
     }
+
+        /* =========================
+    DARK PATTERN 
+    ========================= */
+
+    // Récupérer les éléments de la fenêtre
+    const popup = document.querySelector("#popup-notifications");
+    const fermerPopup = document.querySelector("#fermer-popup");
+
+    const boutonOui = document.querySelector("#notifications-oui");
+    const boutonImportantes = document.querySelector("#notifications-importantes");
+    const boutonNon = document.querySelector("#notifications-non");
+
+    // Vérifier que la fenêtre existe sur la page
+    if (popup && fermerPopup && boutonOui && boutonImportantes && boutonNon) {
+
+        // Afficher la fenêtre après un court délai
+        setTimeout(function () {
+            popup.hidden = false;
+            fermerPopup.focus();
+        }, 1500);
+
+        // Fonction pour fermer la fenêtre
+        function fermerFenetre() {
+            popup.hidden = true;
+        }
+
+        // Fermer avec la croix
+        fermerPopup.addEventListener("click", fermerFenetre);
+
+        // Choix : toutes les notifications
+        boutonOui.addEventListener("click", function () {
+            console.log("Choix : toutes les notifications");
+            fermerFenetre();
+        });
+
+        // Choix : changements importants
+        boutonImportantes.addEventListener("click", function () {
+            console.log("Choix : changements importants");
+            fermerFenetre();
+        });
+
+        // Choix : aucune notification
+        boutonNon.addEventListener("click", function () {
+            console.log("Choix : aucune notification");
+            fermerFenetre();
+        });
+
+        // Fermer avec la touche Échap
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape" && !popup.hidden) {
+                fermerFenetre();
+            }
+        });
+
+    }

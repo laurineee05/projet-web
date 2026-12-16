@@ -192,5 +192,58 @@
   <footer>
     <p>Laurine Cardinaux · 3MOCINF1 · Gymnase du Bugnon</p>
   </footer>
+
+    <!-- Dark Pattern : interférence visuelle -->
+    <div class="popup-overlay" id="popup-notifications" hidden>
+
+        <div class="popup-contenu"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="popup-titre">
+
+            <!-- Bouton pour fermer la fenêtre -->
+            <button type="button"
+                    class="popup-fermer"
+                    id="fermer-popup"
+                    aria-label="Fermer la fenêtre">
+                &times;
+            </button>
+
+            <!-- Titre de la fenêtre -->
+            <h2 id="popup-titre">Restez informée !</h2>
+
+            <!-- Message -->
+            <p>
+                Veux-tu recevoir des notifications pour être
+                au courant des changements concernant
+                le football féminin vaudois ?
+            </p>
+
+            <!-- Boutons de choix -->
+            <div class="popup-boutons">
+
+                <button type="button"
+                        id="notifications-oui"
+                        class="popup-btn-principal">
+                    Oui, je veux !
+                </button>
+
+                <button type="button"
+                        id="notifications-importantes"
+                        class="popup-btn-secondaire">
+                    Seulement les changements importants
+                </button>
+
+                <button type="button"
+                        id="notifications-non"
+                        class="popup-btn-refuser">
+                    Non merci
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
 </body>
 </html>
