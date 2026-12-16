@@ -953,3 +953,112 @@ tr:hover td {
 .dark-mode .taille-texte input {
     accent-color: #e5c4d4;
 }
+
+
+
+/* =========================
+   MENU ADAPTATIF
+========================= */
+
+/* Conteneur principal du menu */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Navigation */
+.navigation {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Liens du menu */
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Boutons du menu */
+.menu a {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* Options à droite */
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 10px;
+
+    width: 260px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+/* Case contenant le curseur */
+.taille-texte {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 10px;
+
+    background-color: #f7f7f7;
+    border-radius: 10px;
+}
+
+/* Curseur */
+.taille-texte input {
+    width: 70px;
+    min-width: 0;
+    flex: 1;
+}
+
+/* Texte du curseur */
+.taille-texte label {
+    white-space: nowrap;
+    font-size: 0.75rem;
+}
+
+/* Pourcentage */
+#valeur-taille {
+    white-space: nowrap;
+    font-size: 0.75rem;
+}
+
+/* =========================
+   ADAPTATION PETITS ÉCRANS
+========================= */
+
+@media (max-width: 900px) {
+
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navigation {
+        width: 100%;
+        flex: auto;
+    }
+
+    .options {
+        width: 100%;
+        max-width: 350px;
+        justify-content: center;
+    }
+}
