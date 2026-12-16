@@ -880,3 +880,76 @@ tr:hover td {
     }
 
 }
+
+/* =========================
+   CURSEUR TAILLE DU TEXTE
+========================= */
+
+/* Organisation des options du menu */
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* Conteneur du curseur */
+.taille-texte {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    background-color: #f7f7f7;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+}
+
+/* Texte du curseur */
+.taille-texte label {
+    font-size: 0.85rem;
+    color: #4a4a4a;
+    white-space: nowrap;
+}
+
+/* Curseur */
+.taille-texte input {
+    width: 100px;
+
+    accent-color: #d4a7b7;
+
+    cursor: pointer;
+}
+
+/* Pourcentage affiché */
+#valeur-taille {
+    font-size: 0.85rem;
+    color: #4a4a4a;
+    white-space: nowrap;
+}
+
+/* =========================
+   MODE SOMBRE
+========================= */
+
+/* Fond du curseur */
+.dark-mode .taille-texte {
+    background-color: #6b7178;
+}
+
+/* Textes en mode sombre */
+.dark-mode .taille-texte label,
+.dark-mode #valeur-taille {
+    color: white;
+}
+
+/* Couleur du curseur */
+.dark-mode .taille-texte input {
+    accent-color: #e5c4d4;
+}

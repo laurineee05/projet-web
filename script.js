@@ -162,3 +162,37 @@ if (formulaireFiltres) {
     rechercherEquipes();
 
 }
+    /* =========================
+    MODIFICATION TAILLE DU TEXTE
+    ========================= */
+
+    // Récupérer le curseur
+    const curseurTaille = document.querySelector("#taille-police");
+
+    // Récupérer le texte du pourcentage
+    const valeurTaille = document.querySelector("#valeur-taille");
+
+    // Vérifier que le curseur existe
+    if (curseurTaille && valeurTaille) {
+
+        // Fonction pour modifier la taille du texte
+        function modifierTailleTexte() {
+
+            // Récupérer la valeur du curseur
+            const taille = Number(curseurTaille.value);
+
+            // Modifier la taille de base du texte
+            document.documentElement.style.fontSize = taille + "%";
+
+            // Afficher le pourcentage sélectionné
+            valeurTaille.textContent = taille + " %";
+
+        }
+
+        // Modifier la taille lorsque le curseur bouge
+        curseurTaille.addEventListener("input", modifierTailleTexte);
+
+        // Appliquer la taille initiale
+        modifierTailleTexte();
+
+    }
