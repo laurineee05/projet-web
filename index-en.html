@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Women's Football Vaud</title>
+
+    <!-- CSS and JavaScript files -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <!-- Main navigation container -->
+        <div class="header-container">
+
+            <!-- Website logo -->
+            <div class="logo">
+                <a href="index-en.html">
+                    <img src="logo.png" alt="Women's Football Vaud logo">
+                </a>
+            </div>
+
+            <!-- Main navigation -->
+            <nav class="navigation">
+
+                <ul class="menu">
+
+                    <li>
+                        <a href="index-en.html" class="page-active">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="criteres-en.html">
+                            Criteria
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="equipes-en.html">
+                            Teams
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="credits-en.html">
+                            Credits
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- Settings -->
+            <div class="options">
+
+                <!-- Language selector -->
+                <label for="langue">Language</label>
+
+                <select id="langue" name="langue">
+
+                    <!-- French version -->
+                    <option value="fr">Français</option>
+
+                    <!-- English version -->
+                    <option value="en">English</option>
+
+                </select>
+                
+
+                <!-- Dark mode button -->
+                <button id="theme-button" type="button">
+                    Dark mode
+                </button>
+
+                <!-- Text size settings -->
+                <div class="taille-texte">
+
+                    <!-- Slider label -->
+                    <label for="taille-police">
+                        Text size
+                    </label>
+
+                    <!-- Text size slider -->
+                    <input
+                        type="range"
+                        id="taille-police"
+                        min="80"
+                        max="150"
+                        step="1"
+                        value="100"
+                    >
+
+                    <!-- Selected percentage -->
+                    <span id="valeur-taille">100 %</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             INTRODUCTION SECTION
+        ========================= -->
+
+        <section class="hero">
+
+            <!-- Main text -->
+            <div class="hero-content">
+
+                <h2>
+                    Find a women's football club in the canton of Vaud
+                </h2>
+
+                <p>
+                    Enter your preferences and discover
+                    the team that suits you best.
+                </p>
+
+                <!-- Button linking to the teams page -->
+                <a href="equipes-en.html" class="btn-principal">
+                    Start searching
+                </a>
+
+            </div>
+
+            <!-- Main image -->
+            <figure class="hero-image">
+
+                <img
+                    src="https://media.20min.ch/7/image/2025/06/27/4677cbe9-9a6f-4147-9114-118717ec574a.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1920%2C1280&s=c9cc565b35898e716d60bf8230d4309c"
+                    alt="Football players' legs and a ball during a match"
+                >
+
+            </figure>
+
+        </section>
+
+
+        <!-- =========================
+             WOMEN'S FOOTBALL SECTION
+        ========================= -->
+
+        <section class="section-information">
+
+            <h2>
+                Women's football is on the rise
+            </h2>
+
+            <p>
+                Women's football is experiencing significant growth
+                in Switzerland and in the canton of Vaud.
+
+                More and more clubs are developing women's teams
+                and welcoming new players of all skill levels.
+
+                This website aims to help you easily find a club
+                that matches your expectations and your profile.
+            </p>
+
+
+            <!-- =========================
+                 VAUD DERBY PRESENTATION
+            ========================= -->
+
+            <div class="presentation-derby">
+
+                <h3>
+                    Women's football at the heart of the canton of Vaud
+                </h3>
+
+                <p>
+                    The women's derby between Lausanne and Yverdon
+                    highlights the growing enthusiasm for women's
+                    football in Vaud.
+
+                    Behind these matches are clubs that give players
+                    the opportunity to enjoy their passion.
+
+                    Why not find the team that suits you too?
+                </p>
+
+
+                <!-- Search criteria list -->
+                <h3>
+                    Find a team that matches your preferences
+                </h3>
+
+                <p>
+                    Three criteria can help you find your future club:
+                </p>
+
+                <ul class="liste-derby">
+
+                    <li>
+                        The region where you would like to play.
+                    </li>
+
+                    <li>
+                        The age category that suits you.
+                    </li>
+
+                    <li>
+                        The number of training sessions per week.
+                    </li>
+
+                </ul>
+
+
+                <!-- =========================
+                     KEY FIGURES
+                ========================= -->
+
+                <div class="chiffres-derby">
+
+                    <!-- First figure -->
+                    <div class="chiffre">
+
+                        <span>2</span>
+
+                        <p>
+                            Cities competing in this derby
+                        </p>
+
+                    </div>
+
+                    <!-- Second figure -->
+                    <div class="chiffre">
+
+                        <span>3</span>
+
+                        <p>
+                            Criteria to find your team
+                        </p>
+
+                    </div>
+
+                    <!-- Third figure -->
+                    <div class="chiffre">
+
+                        <span>1</span>
+
+                        <p>
+                            Shared passion: football
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 DERBY VIDEO
+            ========================= -->
+
+            <div class="video-container">
+
+                <!-- YouTube video -->
+                <iframe
+                    src="https://www.youtube.com/embed/i3za5EQbJ_I"
+                    title="Women's football derby between Lausanne and Yverdon"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+                <!-- Video source -->
+                <p class="legende-video">
+                    Source: Proxifoot Vaud,
+                    "Un derby magique en Coupe de Suisse!",
+                    on YouTube.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <p>
+            Laurine Cardinaux · 3MOCINF1 · Gymnase du Bugnon
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         NOTIFICATION POP-UP
+    ========================= -->
+
+    <div class="popup-overlay"
+         id="popup-notifications"
+         hidden>
+
+        <div class="popup-contenu"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="popup-titre">
+
+            <!-- Close button -->
+            <button
+                type="button"
+                class="popup-fermer"
+                id="fermer-popup"
+                aria-label="Close the window">
+                &times;
+            </button>
+
+            <!-- Pop-up title -->
+            <h2 id="popup-titre">
+                Stay informed!
+            </h2>
+
+            <!-- Notification message -->
+            <p>
+                Would you like to receive notifications
+                to stay informed about updates concerning
+                women's football in the canton of Vaud?
+            </p>
+
+            <!-- Notification options -->
+            <div class="popup-boutons">
+
+                <!-- Accept all notifications -->
+                <button
+                    type="button"
+                    id="notifications-oui"
+                    class="popup-btn-principal">
+                    Yes, please!
+                </button>
+
+                <!-- Important updates only -->
+                <button
+                    type="button"
+                    id="notifications-importantes"
+                    class="popup-btn-secondaire">
+                    Important updates only
+                </button>
+
+                <!-- Decline notifications -->
+                <button
+                    type="button"
+                    id="notifications-non"
+                    class="popup-btn-refuser">
+                    No, thanks
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

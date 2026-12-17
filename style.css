@@ -54,23 +54,21 @@ body {
    LOGO
 ========================= */
 .logo {
-    background-color: white;
-
-    padding: 12px 20px;
-
-    border-radius: 12px;
-
-    font-weight: bold;
-
-    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
 }
 
-.logo a {
-    text-decoration: none;
+/* Taille du logo */
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
 
-    color: #d87093;
-
-    font-size: 1.1rem;
+/* Effet au survol */
+.logo img:hover {
+    opacity: 0.8;
+    transition: 0.3s;
 }
 
 /* =========================
@@ -278,28 +276,46 @@ footer {
 
 
 
+/* =========================
+   TABLEAU DES CLUBS
+========================= */
+
+/* Style général du tableau */
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: rgb(208, 156, 198);
-    border-radius: 15px;
+    background-color: white;
+    border: 2px solid #c5b5bf;
+    border-radius: 10px;
     overflow: hidden;
 }
 
+/* En-têtes du tableau */
 th {
-    background-color: #a97e9b;
-    color: rgb(196, 146, 183);
+    background-color: #f3e5ed;
+    color: #444444;
     padding: 15px;
-}
-
-td {
-    padding: 15px;
-    border-bottom: 1px solid #b991ae;
     text-align: center;
+    border: 1px solid #c5b5bf;
 }
 
-tr:hover {
-    background-color: #f9f2f5;
+/* Cellules du tableau */
+td {
+    background-color: white;
+    color: #4a4a4a;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #c5b5bf;
+}
+
+/* Une ligne sur deux */
+tr:nth-child(even) td {
+    background-color: #faf7f9;
+}
+
+/* Effet au passage de la souris */
+tr:hover td {
+    background-color: #f5eaf0;
 }
 /* =========================
    MODE SOMBRE
@@ -361,3 +377,961 @@ tr:hover {
 }
 
 
+
+/* ==========================================
+   PAGE ÉQUIPES
+========================================== */
+
+
+/* ==========================================
+   SECTION DES FILTRES
+========================================== */
+
+.section-filtres {
+    background-color: white;
+    margin: 20px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Titre principal */
+.section-filtres h1 {
+    font-size: 2rem;
+    color: #4a4a4a;
+    margin-bottom: 15px;
+}
+
+/* Texte de présentation */
+.section-filtres p {
+    color: #666666;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   DISPOSITION DES FILTRES
+========================================== */
+
+/* Les trois filtres sont alignés */
+.filtres-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+/* Chaque filtre */
+.filtre {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Nom du filtre */
+.filtre label {
+    font-weight: bold;
+    color: #4a4a4a;
+    font-size: 0.95rem;
+}
+
+/* Menu déroulant */
+.filtre select {
+    width: 100%;
+    padding: 14px;
+
+    background-color: #faf8f9;
+    color: #4a4a4a;
+
+    border: 1px solid #d8cbd2;
+    border-radius: 10px;
+
+    font-size: 0.95rem;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* Effet lorsqu'on sélectionne un filtre */
+.filtre select:focus {
+    outline: 2px solid #d4a7b7;
+    border-color: #d4a7b7;
+}
+
+/* Bouton rechercher */
+.section-filtres .btn-principal {
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+
+    background-color: #e8cbd8;
+    color: #40383e;
+
+    padding: 14px 30px;
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+/* Effet au survol */
+.section-filtres .btn-principal:hover {
+    background-color: #d4a7b7;
+}
+
+
+/* ==========================================
+   SECTION DES RÉSULTATS
+========================================== */
+
+.section-resultats {
+    background-color: white;
+
+    margin: 20px;
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Titre des résultats */
+.section-resultats h2 {
+    font-size: 1.7rem;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+}
+
+/* Texte sous le titre */
+.section-resultats > p {
+    color: #777777;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   GRILLE DES ÉQUIPES
+========================================== */
+
+/* Trois cartes par ligne */
+.grille-equipes {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* ==========================================
+   CARTES DES ÉQUIPES
+========================================== */
+
+/* Carte complète */
+.carte-equipe {
+    background-color: white;
+
+    border: 1px solid #e5dce1;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 300px;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Animation au passage de la souris */
+.carte-equipe:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ==========================================
+   PARTIE SUPÉRIEURE : LOGO
+========================================== */
+
+.carte-logo {
+    background-color: #faf7f9;
+
+    height: 180px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    border-bottom: 1px solid #e5dce1;
+}
+
+/* Image du logo */
+.carte-logo img {
+    max-width: 140px;
+    max-height: 130px;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    transition: transform 0.2s;
+}
+
+/* Le logo s'agrandit légèrement au survol */
+.carte-equipe:hover .carte-logo img {
+    transform: scale(1.05);
+}
+
+
+/* ==========================================
+   PARTIE INFÉRIEURE : INFORMATIONS
+========================================== */
+
+.carte-informations {
+    padding: 25px;
+
+    background-color: white;
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Nom du club */
+.carte-informations h3 {
+    font-size: 1.2rem;
+    color: #484048;
+
+    margin-bottom: 10px;
+}
+
+/* Catégorie */
+.carte-informations p {
+    font-size: 0.95rem;
+    color: #777777;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX ÉCRANS
+========================================== */
+
+/* Tablettes : deux cartes par ligne */
+@media (max-width: 900px) {
+
+    .grille-equipes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .filtres-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Téléphones : une carte par ligne */
+@media (max-width: 600px) {
+
+    .grille-equipes {
+        grid-template-columns: 1fr;
+    }
+
+    .section-filtres,
+    .section-resultats {
+        margin: 10px 0;
+        padding: 20px;
+    }
+
+    .carte-logo {
+        height: 160px;
+    }
+
+}
+
+
+/* ==========================================
+   MODE SOMBRE : PAGE ÉQUIPES
+========================================== */
+
+/* Fond des sections */
+.dark-mode .section-filtres,
+.dark-mode .section-resultats {
+    background-color: #5a5f66;
+}
+
+/* Titres et textes */
+.dark-mode .section-filtres h1,
+.dark-mode .section-filtres p,
+.dark-mode .section-resultats h2,
+.dark-mode .section-resultats > p,
+.dark-mode .filtre label {
+    color: #f5f5f5;
+}
+
+/* Menus déroulants */
+.dark-mode .filtre select {
+    background-color: #6b7178;
+    color: white;
+    border-color: #85818a;
+}
+
+/* Cartes des équipes */
+.dark-mode .carte-equipe {
+    background-color: #62676e;
+    border-color: #85818a;
+}
+
+/* Partie du logo */
+.dark-mode .carte-logo {
+    background-color: #6b7178;
+    border-color: #85818a;
+}
+
+/* Partie des informations */
+.dark-mode .carte-informations {
+    background-color: #62676e;
+}
+
+/* Nom du club */
+.dark-mode .carte-informations h3 {
+    color: white;
+}
+
+/* Catégorie */
+.dark-mode .carte-informations p {
+    color: #eeeeee;
+}
+
+/* Bouton rechercher */
+.dark-mode .section-filtres .btn-principal {
+    background-color: #d4a7b7;
+    color: #292329;
+}
+
+/* Survol du bouton */
+.dark-mode .section-filtres .btn-principal:hover {
+    background-color: #e5c4d4;
+}
+
+/* =========================
+   PAGE CRÉDITS ET SOURCES
+========================= */
+
+/* Conteneur principal */
+.section-credits {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 20px;
+}
+
+/* Case blanche du titre */
+.section-credits > h1 {
+    background-color: white;
+    color: #4a4a4a;
+
+    padding: 35px 40px 10px;
+
+    border-radius: 15px 15px 0 0;
+
+    font-size: 2rem;
+}
+
+/* Introduction */
+.introduction-credits {
+    background-color: white;
+    color: #666666;
+
+    padding: 0 40px 35px;
+
+    border-radius: 0 0 15px 15px;
+
+    /* Rapproche le texte du titre */
+    margin-top: -25px;
+    line-height: 1.8;
+}
+
+/* Cases blanches des crédits */
+.bloc-credits {
+    background-color: white;
+
+    padding: 40px;
+    border-radius: 15px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Titres des cases */
+.bloc-credits h2 {
+    color: #4a4a4a;
+
+    font-size: 1.5rem;
+
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+
+    /* Ligne de séparation rose pâle */
+    border-bottom: 2px solid #f0dce6;
+}
+
+/* Paragraphes */
+.bloc-credits p {
+    color: #666666;
+
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Informations importantes */
+.bloc-credits strong {
+    color: #484048;
+}
+
+/* Liens vers les sources */
+.lien-source {
+    display: inline-block;
+
+    background-color: #f0dce6;
+    color: #484048;
+
+    padding: 12px 20px;
+    margin-top: 10px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+/* Effet au survol */
+.lien-source:hover {
+    background-color: #e5c4d4;
+}
+
+/* =========================
+   MODE SOMBRE : CRÉDITS
+========================= */
+
+/* Fond des cases */
+.dark-mode .section-credits > h1,
+.dark-mode .introduction-credits,
+.dark-mode .bloc-credits {
+    background-color: #5a5f66;
+}
+
+/* Textes */
+.dark-mode .section-credits > h1,
+.dark-mode .introduction-credits,
+.dark-mode .bloc-credits h2,
+.dark-mode .bloc-credits p,
+.dark-mode .bloc-credits strong {
+    color: #f5f5f5;
+}
+
+/* Séparation des titres */
+.dark-mode .bloc-credits h2 {
+    border-bottom-color: #85818a;
+}
+
+/* Liens */
+.dark-mode .lien-source {
+    background-color: #d4a7b7;
+    color: #292329;
+}
+
+.dark-mode .lien-source:hover {
+    background-color: #e5c4d4;
+}
+
+/* =========================
+   VERSION TÉLÉPHONE
+========================= */
+
+@media (max-width: 600px) {
+
+    .section-credits {
+        margin: 10px 0;
+        gap: 20px;
+    }
+
+    .section-credits > h1 {
+        padding: 25px 20px 10px;
+        font-size: 1.6rem;
+    }
+
+    .introduction-credits {
+        padding: 0 20px 25px;
+        margin-top: -20px;
+    }
+
+    .bloc-credits {
+        padding: 25px 20px;
+    }
+
+}
+
+/* =========================
+   CURSEUR TAILLE DU TEXTE
+========================= */
+
+/* Organisation des options du menu */
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* Conteneur du curseur */
+.taille-texte {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    background-color: #f7f7f7;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+}
+
+/* Texte du curseur */
+.taille-texte label {
+    font-size: 0.85rem;
+    color: #4a4a4a;
+    white-space: nowrap;
+}
+
+/* Curseur */
+.taille-texte input {
+    width: 100px;
+
+    accent-color: #d4a7b7;
+
+    cursor: pointer;
+}
+
+/* Pourcentage affiché */
+#valeur-taille {
+    font-size: 0.85rem;
+    color: #4a4a4a;
+    white-space: nowrap;
+}
+
+/* =========================
+   MODE SOMBRE
+========================= */
+
+/* Fond du curseur */
+.dark-mode .taille-texte {
+    background-color: #6b7178;
+}
+
+/* Textes en mode sombre */
+.dark-mode .taille-texte label,
+.dark-mode #valeur-taille {
+    color: white;
+}
+
+/* Couleur du curseur */
+.dark-mode .taille-texte input {
+    accent-color: #e5c4d4;
+}
+
+
+
+/* =========================
+   MENU ADAPTATIF
+========================= */
+
+/* Conteneur principal du menu */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Navigation */
+.navigation {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Liens du menu */
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Boutons du menu */
+.menu a {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* Options à droite */
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 10px;
+
+    width: 260px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+/* Case contenant le curseur */
+.taille-texte {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 10px;
+
+    background-color: #f7f7f7;
+    border-radius: 10px;
+}
+
+/* Curseur */
+.taille-texte input {
+    width: 70px;
+    min-width: 0;
+    flex: 1;
+}
+
+/* Texte du curseur */
+.taille-texte label {
+    white-space: nowrap;
+    font-size: 0.75rem;
+}
+
+/* Pourcentage */
+#valeur-taille {
+    white-space: nowrap;
+    font-size: 0.75rem;
+}
+
+/* =========================
+   ADAPTATION PETITS ÉCRANS
+========================= */
+
+@media (max-width: 900px) {
+
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navigation {
+        width: 100%;
+        flex: auto;
+    }
+
+    .options {
+        width: 100%;
+        max-width: 350px;
+        justify-content: center;
+    }
+}
+
+/* =========================
+   PRÉSENTATION DU DERBY
+========================= */
+
+/* Conteneur du texte */
+.presentation-derby {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+/* Titres */
+.presentation-derby h3 {
+    color: #4a4a4a;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    margin-top: 30px;
+}
+
+/* Paragraphes */
+.presentation-derby p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Liste des critères */
+.liste-derby {
+    padding-left: 25px;
+    margin-bottom: 30px;
+}
+
+.liste-derby li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Conteneur des chiffres */
+.chiffres-derby {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* Petites cases des chiffres */
+.chiffre {
+    background-color: #f8f3f6;
+    border: 1px solid #e5dce1;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Chiffres */
+.chiffre span {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #a47f8e;
+}
+
+/* Description */
+.chiffre p {
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 0.95rem;
+}
+
+/* Affichage de la vidéo YouTube */
+.video-container iframe {
+    width: 100%;
+    max-width: 750px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+/* =========================
+   MODE SOMBRE
+========================= */
+
+.dark-mode .presentation-derby h3,
+.dark-mode .presentation-derby p,
+.dark-mode .liste-derby li {
+    color: #f5f5f5;
+}
+
+.dark-mode .chiffre {
+    background-color: #6b7178;
+    border-color: #85818a;
+}
+
+.dark-mode .chiffre span {
+    color: #f0dce6;
+}
+
+/* =========================
+   VERSION TÉLÉPHONE
+========================= */
+
+@media (max-width: 600px) {
+    .chiffres-derby {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================
+   Dark Pattern
+========================= */
+
+/* Fond derrière la fenêtre */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.35);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    z-index: 1000;
+}
+
+/* Masquer la fenêtre */
+.popup-overlay[hidden] {
+    display: none;
+}
+
+/* Case blanche */
+.popup-contenu {
+    position: relative;
+
+    background-color: white;
+    color: #4a4a4a;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    max-width: 450px;
+    width: 100%;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Titre */
+.popup-contenu h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Texte */
+.popup-contenu p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Croix de fermeture */
+.popup-fermer {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    background: none;
+    border: none;
+
+    font-size: 1.8rem;
+    color: #666666;
+
+    cursor: pointer;
+}
+
+/* Organisation des boutons */
+.popup-boutons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Style commun aux boutons */
+.popup-boutons button {
+    padding: 12px 18px;
+
+    border-radius: 10px;
+    border: 1px solid #d8cbd2;
+
+    font-size: 0.95rem;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+/* Bouton principal */
+.popup-btn-principal {
+    background-color: #e8cbd8;
+    color: #40383e;
+}
+
+/* Deuxième choix */
+.popup-btn-secondaire {
+    background-color: #f8f3f6;
+    color: #40383e;
+}
+
+/* Refus */
+.popup-btn-refuser {
+    background-color: white;
+    color: #4a4a4a;
+}
+
+/* Effet au survol */
+.popup-boutons button:hover {
+    background-color: #e5c4d4;
+}
+
+
+/* =========================
+   SOURCES DES LOGOS
+========================= */
+
+.sources-logos {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+/* Liste des sources */
+.liste-sources {
+    columns: 2;
+    column-gap: 40px;
+    padding-left: 25px;
+}
+
+/* Chaque élément de la liste */
+.liste-sources li {
+    margin-bottom: 12px;
+    break-inside: avoid;
+}
+
+/* Liens */
+.liste-sources a {
+    color: #765c70;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+/* Effet au survol */
+.liste-sources a:hover {
+    color: #b27d9e;
+    text-decoration: underline;
+}
+
+/* Adaptation aux petits écrans */
+@media (max-width: 650px) {
+    .liste-sources {
+        columns: 1;
+    }
+}
+
+/* Mode sombre */
+body.dark-mode .sources-logos {
+    background-color: #333333;
+}
+
+body.dark-mode .liste-sources a {
+    color: #e0b9d1;
+}

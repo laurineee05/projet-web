@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football féminin Vaud</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+
+    <!-- Conteneur principal du menu -->
+    <div class="header-container">
+
+        <!-- Logo du site -->
+       <div class="logo">
+            <a href="index.html">
+                 <img src="logo.png" alt="Logo Féminin Vaud">
+             </a>
+        </div>
+
+        <!-- Navigation principale -->
+        <nav class="navigation">
+
+            <ul class="menu">
+                <li>
+                    <a href="index.html" class="page-active">Accueil</a>
+                </li>
+
+                <li>
+                    <a href="criteres.html">Critères</a>
+                </li>
+
+                <li>
+                    <a href="equipes.html">Équipes</a>
+                </li>
+
+                <li>
+                    <a href="credits.html">Crédits</a>
+                </li>
+            </ul>
+
+        </nav>
+
+        <!-- Zone des paramètres -->
+        <div class="options">
+
+            <!-- Sélecteur de langue -->
+            <label for="langue">Langue</label>
+
+            <select id="langue" name="langue">
+
+                <!-- Version française -->
+                <option value="fr">Français</option>
+
+                <!-- Version anglaise -->
+                <option value="en">English</option>
+
+            </select>
+
+            <!-- Bouton mode sombre -->
+            <button id="theme-button" type="button">
+                Sombre
+            </button>
+
+            <!-- Réglage de la taille du texte -->
+            <div class="taille-texte">
+
+            <!-- Texte du curseur -->
+            <label for="taille-police">
+                 Taille du texte
+            </label>
+
+            <!-- Curseur pour modifier la taille -->
+            <input
+                type="range"
+                id="taille-police"
+                min="80"
+                max="150"
+                step="1"
+                value="100"
+    >
+
+        <!-- Affichage du pourcentage -->
+        <span id="valeur-taille">100 %</span>
+
+        
+
+        </div>
+
+    </div>
+
+</header>
+
+  <main>
+        <!-- Section d'introduction -->
+    <section class="hero">
+
+        <!-- Texte principal -->
+        <div class="hero-content">
+            <h2>Trouvez un club de football féminin dans le canton de Vaud</h2>
+
+            <p>
+                Renseignez vos critères et découvrez l'équipe qui vous correspond le mieux.
+            </p>
+
+            <!-- Bouton vers la page des équipes -->
+            <a href="equipes.html" class="btn-principal">
+                Commencer la recherche
+            </a>
+        </div>
+
+        <!-- Image principale -->
+        <figure class="hero-image">
+            <img
+                src="https://media.20min.ch/7/image/2025/06/27/4677cbe9-9a6f-4147-9114-118717ec574a.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1920%2C1280&s=c9cc565b35898e716d60bf8230d4309c"
+                alt="Jambes avec ballon pendant un match"
+            >
+        </figure>
+
+    </section>
+
+    <!-- Première section informative -->
+    <section class="section-information">
+
+       <h2>Le football féminin en plein essor</h2>
+
+      <p>
+      Le football féminin connaît une croissance importante en Suisse et dans le canton de Vaud. De plus en plus de clubs développent leurs équipes féminines et accueillent de nouvelles joueuses de tous niveaux. Ce site a pour objectif de vous aider à trouver facilement le club qui correspond à vos attentes et à votre profil.
+     </p>    
+     <div class="presentation-derby">
+
+    <h3>Le football féminin au cœur du canton de Vaud</h3>
+
+    <p>
+        Le derby féminin entre Lausanne et Yverdon illustre
+        le dynamisme du football féminin vaudois.
+        Derrière ces rencontres se trouvent des clubs qui
+        permettent aux joueuses de pratiquer leur passion.
+        Pourquoi ne pas trouver, vous aussi, l'équipe qui vous correspond ?
+    </p>
+
+    <!-- Liste des critères de recherche -->
+    <h3>Une équipe adaptée à vos envies</h3>
+
+    <p>
+        Pour trouver votre futur club, trois critères peuvent
+        vous aider :
+    </p>
+
+    <ul class="liste-derby">
+        <li>La région dans laquelle vous souhaitez jouer.</li>
+        <li>La catégorie correspondant à votre âge.</li>
+        <li>Le nombre d'entraînements par semaine.</li>
+    </ul>
+
+    <!-- Quelques chiffres -->
+    <div class="chiffres-derby">
+
+        <div class="chiffre">
+            <span>2</span>
+            <p>Villes réunies dans ce derby</p>
+        </div>
+
+        <div class="chiffre">
+            <span>3</span>
+            <p>Critères pour trouver votre équipe</p>
+        </div>
+
+        <div class="chiffre">
+            <span>1</span>
+            <p>Passion commune : le football</p>
+        </div>
+
+    </div>
+
+</div>
+    <div class="video-container">
+
+            <iframe
+                src="https://www.youtube.com/embed/i3za5EQbJ_I"
+                title="Derby féminin vaudois entre Lausanne et Yverdon"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <p class="legende-video">
+                Source : Proxifoot Vaud, "Un derby magique en Coupe de Suisse !", sur Youtube
+            </p>
+
+        </div>
+    </section>
+
+ 
+  </main>
+
+  <footer>
+    <p>Laurine Cardinaux · 3MOCINF1 · Gymnase du Bugnon</p>
+  </footer>
+
+    <!-- Dark Pattern : interférence visuelle -->
+    <div class="popup-overlay" id="popup-notifications" hidden>
+
+        <div class="popup-contenu"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="popup-titre">
+
+            <!-- Bouton pour fermer la fenêtre -->
+            <button type="button"
+                    class="popup-fermer"
+                    id="fermer-popup"
+                    aria-label="Fermer la fenêtre">
+                &times;
+            </button>
+
+            <!-- Titre de la fenêtre -->
+            <h2 id="popup-titre">Restez informée !</h2>
+
+            <!-- Message -->
+            <p>
+                Veux-tu recevoir des notifications pour être
+                au courant des changements concernant
+                le football féminin vaudois ?
+            </p>
+
+            <!-- Boutons de choix -->
+            <div class="popup-boutons">
+
+                <button type="button"
+                        id="notifications-oui"
+                        class="popup-btn-principal">
+                    Oui, je veux !
+                </button>
+
+                <button type="button"
+                        id="notifications-importantes"
+                        class="popup-btn-secondaire">
+                    Seulement les changements importants
+                </button>
+
+                <button type="button"
+                        id="notifications-non"
+                        class="popup-btn-refuser">
+                    Non merci
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
