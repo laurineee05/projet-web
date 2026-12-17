@@ -212,11 +212,27 @@ if (formulaireFiltres) {
     // Vérifier que la fenêtre existe sur la page
     if (popup && fermerPopup && boutonOui && boutonImportantes && boutonNon) {
 
-        // Afficher la fenêtre après un court délai
-        setTimeout(function () {
-            popup.hidden = false;
-            fermerPopup.focus();
-        }, 1500);
+    // Vérifier si la fenêtre a déjà été affichée
+        const popupDejaAffiche = sessionStorage.getItem("popupAffiche");
+
+        // Afficher la fenêtre uniquement lors de la première visite
+        if (!popupDejaAffiche) {
+
+            // Attendre 1,5 seconde avant l'affichage
+            setTimeout(function () {
+
+                // Afficher la fenêtre
+                popup.hidden = false;
+
+                // Placer le curseur sur le bouton de fermeture
+                fermerPopup.focus();
+
+                // Mémoriser que la fenêtre a été affichée
+                sessionStorage.setItem("popupAffiche", "oui");
+
+            }, 1500);
+
+}
 
         // Fonction pour fermer la fenêtre
         function fermerFenetre() {
