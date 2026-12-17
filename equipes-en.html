@@ -1,189 +1,197 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Football féminin Vaud</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Football Vaud</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-  <header class="header">
 
-    <!-- Conteneur principal du menu -->
-    <div class="header-container">
+    <header class="header">
 
-        <!-- Logo du site -->
-       <div class="logo">
-            <a href="index.html">
-                 <img src="logo.png" alt="Logo Féminin Vaud">
-             </a>
-        </div>
+        <!-- Main menu container -->
+        <div class="header-container">
 
+            <!-- Website logo -->
+            <div class="logo">
+                <a href="index-en.html">
+                    <img src="logo.png" alt="Women's Football Vaud logo">
+                </a>
+            </div>
 
-        <!-- Navigation principale -->
-        <nav class="navigation">
+            <!-- Main navigation -->
+            <nav class="navigation">
 
-            <ul class="menu">
-                <li>
-                    <a href="index.html">Accueil</a>
-                </li>
+                <ul class="menu">
 
-                <li>
-                    <a href="criteres.html">Critères</a>
-                </li>
+                    <li>
+                        <a href="index-en.html">Home</a>
+                    </li>
 
-                <li>
-                    <a href="equipes.html" class="page-active">Équipes</a>
-                </li>
+                    <li>
+                        <a href="criteres-en.html">Criteria</a>
+                    </li>
 
-                <li>
-                    <a href="credits.html">Crédits</a>
-                </li>
-            </ul>
+                    <li>
+                        <a href="equipes-en.html" class="page-active">Teams</a>
+                    </li>
 
-        </nav>
-        <div class="options">
+                    <li>
+                        <a href="credits-en.html">Credits</a>
+                    </li>
 
-            <!-- Sélecteur de langue -->
-            <label for="langue">Langue</label>
-            <select id="langue" name="langue">
-                <option value="fr">Français</option>
-                <option value="en">English</option>
-            </select>
+                </ul>
 
-            <!-- Bouton mode sombre -->
-            <button id="theme-button" type="button">
-                Sombre
-            </button>
+            </nav>
 
-            <!-- Réglage de la taille du texte -->
-            <div class="taille-texte">
+            <!-- Settings -->
+            <div class="options">
 
-            <!-- Texte du curseur -->
-            <label for="taille-police">
-                 Taille du texte
-            </label>
+                <!-- Language selector -->
+                <label for="langue">Language</label>
 
-            <!-- Curseur pour modifier la taille -->
-            <input
-                type="range"
-                id="taille-police"
-                min="80"
-                max="150"
-                step="1"
-                value="100"
-    >
+                <select id="langue" name="langue">
+                    <option value="fr">Français</option>
+                    <option value="en">English</option>
+                </select>
 
-        <!-- Affichage du pourcentage -->
-        <span id="valeur-taille">100 %</span>
+                <!-- Dark mode button -->
+                <button id="theme-button" type="button">
+                    Dark mode
+                </button>
 
-        
-        </div>
+                <!-- Text size settings -->
+                <div class="taille-texte">
 
-        </div>
-
-    </div>
-
-</header>
-
-  <main> 
-    <!-- =========================
-         SECTION DES FILTRES
-    ========================= -->
-
-    <section class="section-filtres">
-
-        <h1>Rechercher une équipe</h1>
-
-        <p>
-            Sélectionnez vos critères pour trouver
-            une équipe de football féminin dans le canton de Vaud.
-        </p>
-
-        <!-- Formulaire contenant les filtres -->
-        <form id="formulaire-filtres">
-
-            <div class="filtres-container">
-
-                <!-- Filtre : nombre d'entraînements -->
-                <div class="filtre">
-
-                    <label for="entrainements">
-                        Nombre d'entraînements
+                    <!-- Slider label -->
+                    <label for="taille-police">
+                        Text size
                     </label>
 
-                    <select id="entrainements" name="entrainements">
-                        <option value="">Tous</option>
-                        <option value="1">1 par semaine</option>
-                        <option value="2">2 par semaine</option>
-                        <option value="3">3 par semaine</option>
-                        <option value="4">4 par semaine</option>
-                    </select>
+                    <!-- Slider to change text size -->
+                    <input
+                        type="range"
+                        id="taille-police"
+                        min="80"
+                        max="150"
+                        step="1"
+                        value="100"
+                    >
 
-                </div>
-
-                <!-- Filtre : région -->
-                <div class="filtre">
-
-                    <label for="region">
-                        Région
-                    </label>
-
-                    <select id="region" name="region">
-                        <option value="">Toutes les régions</option>
-                        <option value="lausanne">Lausanne</option>
-                        <option value="la-cote">La Côte</option>
-                        <option value="nord-vaudois">Nord vaudois</option>
-                        <option value="riviera">Riviera</option>
-                        <option value="autre-canton">Autre canton</option>
-                        <option value="broye">Broye</option>
-                    </select>
-
-                </div>
-
-                <!-- Filtre : catégorie -->
-                <div class="filtre">
-
-                    <label for="categorie">
-                        Catégorie
-                    </label>
-
-                    <select id="categorie" name="categorie">
-                        <option value="">Toutes les catégories</option>
-                        <option value="ff14">FF14</option>
-                        <option value="ff17">FF17</option>
-                        <option value="actives">Actives</option>
-                    </select>
+                    <!-- Display percentage -->
+                    <span id="valeur-taille">100 %</span>
 
                 </div>
 
             </div>
 
-            <!-- Bouton pour lancer la recherche -->
-            <button type="submit" class="btn-principal">
-                Rechercher
-            </button>
+        </div>
 
-        </form>
-
-    </section>
+    </header>
 
 
-    <!-- =========================
-         SECTION DES RÉSULTATS
-    ========================= -->
+    <main>
 
-    <section class="section-resultats">
+        <!-- =========================
+             FILTER SECTION
+        ========================= -->
 
-        <h2>Résultats trouvés</h2>
+        <section class="section-filtres">
 
-        <p id="nombre-resultats" aria-live="polite">
-            Sélectionnez vos critères pour trouver une équipe.
-        </p>
+            <h1>Find a team</h1>
 
-        <!-- Grille contenant les équipes -->
-        <div class="grille-equipes">
+            <p>
+                Select your criteria to find
+                a women's football team in the canton of Vaud.
+            </p>
+
+            <!-- Form containing the filters -->
+            <form id="formulaire-filtres">
+
+                <div class="filtres-container">
+
+                    <!-- Filter: number of training sessions -->
+                    <div class="filtre">
+
+                        <label for="entrainements">
+                            Number of training sessions
+                        </label>
+
+                        <select id="entrainements" name="entrainements">
+                            <option value="">All</option>
+                            <option value="1">1 per week</option>
+                            <option value="2">2 per week</option>
+                            <option value="3">3 per week</option>
+                            <option value="4">4 per week</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Filter: region -->
+                    <div class="filtre">
+
+                        <label for="region">
+                            Region
+                        </label>
+
+                        <select id="region" name="region">
+                            <option value="">All regions</option>
+                            <option value="lausanne">Lausanne</option>
+                            <option value="la-cote">La Côte</option>
+                            <option value="nord-vaudois">Northern Vaud</option>
+                            <option value="riviera">Riviera</option>
+                            <option value="autre-canton">Another canton</option>
+                            <option value="broye">Broye</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Filter: category -->
+                    <div class="filtre">
+
+                        <label for="categorie">
+                            Category
+                        </label>
+
+                        <select id="categorie" name="categorie">
+                            <option value="">All categories</option>
+                            <option value="ff14">FF14</option>
+                            <option value="ff17">FF17</option>
+                            <option value="actives">Adults</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <!-- Search button -->
+                <button type="submit" class="btn-principal">
+                    Search
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- =========================
+             RESULTS SECTION
+        ========================= -->
+
+        <section class="section-resultats">
+
+            <h2>Search results</h2>
+
+            <p id="nombre-resultats" aria-live="polite">
+                Select your criteria to find a team.
+            </p>
+
+            <!-- Grid containing the teams -->
+            <div class="grille-equipes">
 
             <!-- Équipe 1 -->
             <article class="carte-equipe"
@@ -199,7 +207,7 @@
                 <!-- Partie inférieure : informations -->
                 <div class="carte-informations">
                     <h3>CS Interstar</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -217,7 +225,7 @@
 
                 <div class="carte-informations">
                     <h3>Xamax Audax</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -235,7 +243,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Aïre-Le-Lignon</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category: 2e Ligue</p>
                 </div>
 
             </article>
@@ -253,7 +261,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Villars-sur-Glâne</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -271,7 +279,7 @@
 
                 <div class="carte-informations">
                     <h3>Lancy FC</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article> 
@@ -288,7 +296,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Etoy</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -305,7 +313,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Vuisternens/Mézières</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -322,7 +330,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Thierrens</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -340,7 +348,7 @@
 
                 <div class="carte-informations">
                     <h3>Team Chablais féminin</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -357,7 +365,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Murten</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -374,7 +382,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Vétroz</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -391,7 +399,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Champel Féminine</h3>
-                    <p>Catégorie : 2e Ligue</p>
+                    <p>Category : 2e Ligue</p>
                 </div>
 
             </article>
@@ -408,7 +416,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Prilly Sports</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -425,7 +433,7 @@
 
                 <div class="carte-informations">
                     <h3>US Terre Sainte II</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -442,7 +450,7 @@
 
                 <div class="carte-informations">
                     <h3>AF LUC-Dorigny</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -459,7 +467,7 @@
 
                 <div class="carte-informations">
                     <h3>Team Plan-Les-Ouates 1 PC</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -476,7 +484,7 @@
 
                 <div class="carte-informations">
                     <h3>CS Interstar 2</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -493,7 +501,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Onex Féminine I</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -510,7 +518,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Veyrier Sports 1</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -527,7 +535,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Azzurri 90 LS</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -544,7 +552,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Prangins Féminin Sport la Côte</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -561,7 +569,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Aire-le-Lignon 2</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -578,7 +586,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Gingins</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -595,7 +603,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Chêne Aubonne</h3>
-                    <p>Catégorie : 3e Ligue</p>
+                    <p>Category : 3e Ligue</p>
                 </div>
 
             </article>
@@ -612,7 +620,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Echallens Région</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -629,7 +637,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Renens II</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -646,7 +654,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Champagne Sports</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -663,7 +671,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Chavornay Sports</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -680,7 +688,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Vallée de Joux</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -697,7 +705,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Vallon du Nozon</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -714,7 +722,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Azzurri 90 LS I</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -731,7 +739,7 @@
 
                 <div class="carte-informations">
                     <h3>US Terre Sainte</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -748,7 +756,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Lausanne Nord II</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -765,7 +773,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Saint-Légier</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -782,7 +790,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Echallens Région II</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -799,7 +807,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Concordia LS</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -816,7 +824,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Renens III</h3>
-                    <p>Catégorie : 4e Ligue</p>
+                    <p>Category : 4e Ligue</p>
                 </div>
 
             </article>
@@ -833,7 +841,7 @@
 
                 <div class="carte-informations">
                     <h3>US Terre Sainte II</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -850,7 +858,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Echallens Région</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -867,7 +875,7 @@
 
                 <div class="carte-informations">
                     <h3>Prangins Sport 1</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -884,7 +892,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Venoge I</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -901,7 +909,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Montreux-Sports I</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -918,7 +926,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Concordia LS I</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -935,7 +943,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Renens</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -952,7 +960,7 @@
 
                 <div class="carte-informations">
                     <h3>US Terre Sainte III</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -969,7 +977,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Yvorne</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -986,7 +994,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Roche</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1003,7 +1011,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Ecublens</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1020,7 +1028,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Bex</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1037,7 +1045,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Concordia LS II</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1054,7 +1062,7 @@
 
                 <div class="carte-informations">
                     <h3>Vevey-Sprts I</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1071,7 +1079,7 @@
 
                 <div class="carte-informations">
                     <h3>Lausanne Nord Academy</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1088,7 +1096,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Bussigny</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1105,7 +1113,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Montreux-Sports</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1122,7 +1130,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Stade-Lausanne-Ouchy I</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1139,7 +1147,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Etoile-Broye</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1156,7 +1164,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Venoge II</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1173,7 +1181,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Italia Nyon</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1190,7 +1198,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Gimel-Bière</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1207,7 +1215,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Lutry</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1224,7 +1232,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Valmont</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1241,7 +1249,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Granges Marnand</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1258,7 +1266,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Stade-Lausanne-Ouchy II</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1275,7 +1283,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Prangins Sport II</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1292,7 +1300,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Cheseaux-Romanel</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1309,7 +1317,7 @@
 
                 <div class="carte-informations">
                     <h3>Futsal Club Gland</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
@@ -1326,7 +1334,7 @@
 
                 <div class="carte-informations">
                     <h3>FC Stade-Payerne</h3>
-                    <p>Catégorie : FF17</p>
+                    <p>Category : FF17</p>
                 </div>
 
             </article>
