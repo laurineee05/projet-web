@@ -1281,3 +1281,57 @@ tr:hover td {
 .popup-boutons button:hover {
     background-color: #e5c4d4;
 }
+
+
+/* =========================
+   SOURCES DES LOGOS
+========================= */
+
+.sources-logos {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+/* Liste des sources */
+.liste-sources {
+    columns: 2;
+    column-gap: 40px;
+    padding-left: 25px;
+}
+
+/* Chaque élément de la liste */
+.liste-sources li {
+    margin-bottom: 12px;
+    break-inside: avoid;
+}
+
+/* Liens */
+.liste-sources a {
+    color: #765c70;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+/* Effet au survol */
+.liste-sources a:hover {
+    color: #b27d9e;
+    text-decoration: underline;
+}
+
+/* Adaptation aux petits écrans */
+@media (max-width: 650px) {
+    .liste-sources {
+        columns: 1;
+    }
+}
+
+/* Mode sombre */
+body.dark-mode .sources-logos {
+    background-color: #333333;
+}
+
+body.dark-mode .liste-sources a {
+    color: #e0b9d1;
+}
